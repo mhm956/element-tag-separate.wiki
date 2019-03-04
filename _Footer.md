@@ -1,1 +1,1 @@
-Test Footer
+[Getting Started](https://github.com/mhm956/element-tag-separate/wiki/LEGO-Element-Wiki) | [Resources](https://github.com/mhm956/element-tag-separate/wiki/Resources)
