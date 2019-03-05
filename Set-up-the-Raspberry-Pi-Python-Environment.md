@@ -9,5 +9,5 @@ python3.5 -m venv venv
 # Activate the virutal environment
 source venv/bin/activate
 # Install the required python pip modules
-pip3 install requirements.txt
+pip3 install -r requirements.txt
 ```
