@@ -28,3 +28,12 @@ source venv/bin/activate
 # Install the required python pip modules
 pip3 install -r requirements.txt
 ```
+
+setting up pi camera
+1. raspi-config
+    1. Enable SSH/VNC/Camera
+    2. Reboot
+    3. Test with raspistill -o test.jpeg
+2. Git clone files (Put file link here)
+3. Copy service file into systemctl directory
+4. Enable service
